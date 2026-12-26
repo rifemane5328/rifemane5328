@@ -9,8 +9,8 @@ SQL queries on Codewars. <img src="https://cdn.simpleicons.org/codewars" height=
 
 ## 📊 Github stats
 
-[![Andrii's GitHub stats](https://github-readme-stats.vercel.app/api?username=rifemane5328&hide=stars&theme=merko)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rifemane5328&layout=donut&theme=merko)](https://github.com/rifemane5328/github-readme-stats)
+[![Andrii's GitHub stats](https://github-stats-extended.vercel.app/api?username=rifemane5328&hide=stars&theme=merko)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=rifemane5328&layout=donut&theme=merko)](https://github.com/rifemane5328/github-stats-extended)
 
 
 ## 📋 Tools & Tecnologies I have experience with:
@@ -36,7 +36,6 @@ SQL queries on Codewars. <img src="https://cdn.simpleicons.org/codewars" height=
     <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" />
     <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
 </p>
-<!-- <img src="https://img.shields.io/badge/-?style=flat&logo=&logoColor=white" /> -->
 
 ## Connect with me:
 
